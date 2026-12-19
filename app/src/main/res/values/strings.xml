@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="cd_history">Calculation history</string>
+    <string name="cd_backspace">Delete last character</string>
+    <string name="cd_toggle_theme">Toggle light or dark theme</string>
+    <string name="cd_clear_all">All clear</string>
+    <string name="cd_clear_entry">Clear</string>
+    <string name="cd_percent">Percent</string>
+    <string name="cd_divide">Divide</string>
+    <string name="cd_multiply">Multiply</string>
+    <string name="cd_subtract">Subtract</string>
+    <string name="cd_add">Add</string>
+    <string name="cd_equals">Equals</string>
+    <string name="cd_negate">Toggle sign</string>
+    <string name="cd_decimal">Decimal point</string>
+    <string name="cd_copy_result">Tap to copy result</string>
+    <string name="history_title">History</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_empty_title">No calculations yet</string>
+    <string name="history_empty_subtitle">Your recent results will appear here so you can tap to reuse them.</string>
+    <string name="copied_to_clipboard">Copied %1$s</string>
+    <string name="error_divide_by_zero">Can\u2019t divide by 0</string>
+    <string name="error_invalid">Error</string>
+    <string name="key_ac">AC</string>
+    <string name="key_percent">%</string>
+    <string name="key_negate">\u00B1</string>
+    <string name="key_decimal">.</string>
+    <string name="key_equals">=</string>
+    <string name="key_divide">\u00F7</string>
+    <string name="key_multiply">\u00D7</string>
+    <string name="key_subtract">\u2212</string>
+    <string name="key_add">+</string>
+    <string name="cd_close_history">Close history</string>
+</resources>
